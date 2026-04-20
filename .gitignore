@@ -1,0 +1,49 @@
+# Ignore Unreal Engine temporary and cache files
+DerivedDataCache/
+Saved/
+Intermediate/
+
+# Ignore compiled binaries
+Binaries/
+Build/Receipts/
+
+# Ignore Visual Studio and Xcode temporary files
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+*.sdf
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+*.pdb
+*.obj
+*.ipch
+*.aps
+*.ncb
+*.user
+*.suo
+*.filters
+
+# Ignore crash logs and autosave files
+*.dump
+*.dmp
+*.autosave
+
+# Ignore Unreal Build Tool files
+Build/Intermediates/
+
+# Ignore system-specific cache files
+.DS_Store
+Thumbs.db
+
+# Ignore backup and temp files
+*.bak
+*.temp
+*.swp
+*.swo
+
+# Ignore Unreal Engine-specific generated files
+*.uproject.sln
+*.uproject.user
